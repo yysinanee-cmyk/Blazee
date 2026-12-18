@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ HARSH RANDI PANNEL 3.0 VIP ⚡</title>
+    <style>
+        :root {
+            --ocean-dark: #020813;
+            --accent-cyan: #00e5ff;
+            --accent-gold: #ffd700;
+            --card-glass: rgba(3, 15, 30, 0.92);
+            --card-border: rgba(0, 229, 255, 0.5);
+            --neon-green: #00e676;
+            --danger-red: #ff1744;
+            --text-light: #e0f7fa;
+            --text-muted: #80deea;
+            --gold-glow: 0 0 15px rgba(255, 215, 0, 0.6);
+            --tg-blue: #0088cc;
+            --purple-neon: #b388ff;
+        }
+
+        body {
+            background: #010a19;
+            color: var(--text-light);
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding-bottom: 40px;
+            min-height: 100vh;
+            user-select: none;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .full-ocean-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            overflow: hidden;
+            background: linear-gradient(180deg, #020b18 0%, #031733 40%, #010d21 80%, #00050d 100%);
+        }
+
+        .danger-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(circle at 50% 30%, rgba(255, 23, 68, 0.18) 0%, transparent 60%),
+                radial-gradient(circle at 50% 80%, rgba(0, 229, 255, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 20% 60%, rgba(179, 136, 255, 0.08) 0%, transparent 40%);
+            animation: sharkDangerPulse 3s ease-in-out infinite alternate;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        @keyframes sharkDangerPulse {
+            0% { opacity: 0.4; }
+            100% { opacity: 0.95; }
+        }
+
+        .ocean-waves {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 200px;
+            z-index: 2;
+        }
+
+        .wave-svg {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 200%;
+            height: 100%;
+            animation: waveMove 10s linear infinite;
+        }
+
+        .wave-svg path {
+            fill: rgba(0, 229, 255, 0.15);
+        }
+
+        @keyframes waveMove {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .bubble {
+            position: absolute;
+            bottom: -20px;
+            background: rgba(0, 229, 255, 0.25);
+            border-radius: 50%;
+            box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.6);
+            animation: floatBubble 12s infinite linear;
+            z-index: 3;
+        }
+
+        .bubble:nth-child(1) { left: 10%; width: 15px; height: 15px; animation-duration: 8s; }
+        .bubble:nth-child(2) { left: 30%; width: 22px; height: 22px; animation-duration: 11s; animation-delay: 2s; }
+        .bubble:nth-child(3) { left: 55%; width: 12px; height: 12px; animation-duration: 7s; animation-delay: 1s; }
+        .bubble:nth-child(4) { left: 75%; width: 18px; height: 18px; animation-duration: 9s; animation-delay: 3s; }
+        .bubble:nth-child(5) { left: 45%; width: 10px; height: 10px; animation-duration: 6s; animation-delay: 0.5s; }
+        .bubble:nth-child(6) { left: 85%; width: 14px; height: 14px; animation-duration: 13s; animation-delay: 4s; }
+
+        @keyframes floatBubble {
+            0% { transform: translateY(0) scale(1); opacity: 0; }
+            20% { opacity: 0.8; }
+            100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+        }
+
+        .swimming-shark {
+            position: fixed;
+            bottom: 110px;
+            width: 140px;
+            height: auto;
+            z-index: 100000;
+            pointer-events: none;
+            filter: drop-shadow(0 5px 15px rgba(0, 229, 255, 0.9));
+            animation: sharkSwim 12s linear infinite;
+        }
+
+        @keyframes sharkSwim {
+            0% { left: -160px; transform: scaleX(-1) translateY(0px); }
+            48% { transform: scaleX(-1) translateY(-15px); }
+            50% { left: 100%; transform: scaleX(1) translateY(-10px); }
+            98% { transform: scaleX(1) translateY(10px); }
+            100% { left: -160px; transform: scaleX(-1) translateY(0px); }
+        }
+
+        .main-wrapper {
+            position: relative;
+            z-index: 10;
+        }
+
+        .header-container {
+            text-align: center;
+            padding: 20px 5px 5px;
+        }
+
+        .zigzag-name {
+            font-size: 26px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #ffffff 0%, var(--accent-cyan) 40%, #ff1744 70%, var(--purple-neon) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(0, 229, 255, 0.7);
+            animation: pulse 2s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.98); }
+            100% { transform: scale(1.03); }
+        }
+
+        .glass-box {
+            max-width: 380px;
+            margin: 15px auto;
+            background: var(--card-glass);
+            border: 1px solid var(--card-border);
+            box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.95), inset 0 0 25px rgba(0, 229, 255, 0.25);
+            border-radius: 20px;
+            padding: 18px;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            text-align: center;
+        }
+
+        .timer-wrapper {
+            background: rgba(1, 8, 20, 0.9);
+            border: 1px solid rgba(0, 229, 255, 0.35);
+            border-radius: 12px;
+            padding: 8px;
+            margin: 10px 0 14px 0;
+            box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.9);
+        }
+
+        .timer-header {
+            font-size: 10px;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .timer-display {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            text-shadow: 0 0 12px rgba(255, 215, 0, 0.7);
+            font-family: monospace;
+        }
+
+        .progress-bar-container {
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 6px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(90deg, #ff1744, var(--accent-cyan), var(--purple-neon));
+            box-shadow: 0 0 10px var(--accent-cyan);
+            transition: width 1s linear;
+        }
+
+        .pred-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 12px 0;
+            background: linear-gradient(145deg, rgba(2, 18, 42, 0.9), rgba(1, 10, 25, 0.95));
+            border-radius: 16px;
+            padding: 12px 10px;
+            border: 1px solid rgba(0, 229, 255, 0.45);
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+        }
+
+        .pred-header {
+            font-size: 11px;
+            color: var(--text-muted);
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+        }
+
+        .bs-badge {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 90%;
+            padding: 8px 0;
+            border-radius: 14px;
+            background: linear-gradient(135deg, rgba(0, 229, 255, 0.2), rgba(0, 119, 255, 0.35));
+            border: 1px solid var(--accent-cyan);
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+        }
+
+        .pred-type {
+            font-size: 20px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #ffffff;
+            text-shadow: 0 0 12px var(--accent-cyan);
+        }
+
+        .pred-num-box {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--accent-gold);
+            margin-top: 4px;
+            letter-spacing: 1px;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 3px 12px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 215, 0, 0.4);
+            box-shadow: var(--gold-glow);
+        }
+
+        table {
+            width: 100%;
+            margin-top: 10px;
+            border-collapse: collapse;
+            font-size: 11px;
+        }
+
+        th {
+            color: var(--text-muted);
+            border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+            padding: 6px 2px;
+            text-transform: uppercase;
+            font-size: 9px;
+        }
+
+        td {
+            padding: 8px 2px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        .status-win {
+            color: var(--neon-green);
+            font-weight: 900;
+            text-shadow: 0 0 8px rgba(0, 230, 118, 0.6);
+        }
+
+        .status-loss {
+            color: var(--danger-red);
+            font-weight: 900;
+            text-shadow: 0 0 8px rgba(255, 23, 68, 0.6);
+        }
+
+        .status-jackpot {
+            color: var(--accent-gold);
+            font-weight: 900;
+            animation: pulse 1s infinite alternate;
+            text-shadow: 0 0 12px rgba(255, 215, 0, 0.9);
+        }
+
+        .hud-badge {
+            display: inline-block;
+            margin: 4px 2px;
+            padding: 3px 10px;
+            background: rgba(1, 8, 20, 0.85);
+            border: 1px solid rgba(0, 229, 255, 0.35);
+            border-radius: 8px;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.9);
+        }
+
+        .engine-badge {
+            margin-top: 6px;
+            font-size: 10px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #00e676;
+            text-shadow: 0 0 10px rgba(0, 230, 118, 0.7);
+            animation: pulse 1.5s infinite alternate;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="full-ocean-bg">
+        <div class="danger-overlay"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+
+        <div class="ocean-waves">
+            <svg class="wave-svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0 C150,90 350,-40 500,50 C650,140 900,10 1200,40 L1200,120 L0,120 Z"></path>
+            </svg>
+        </div>
+    </div>
+
+    <img src="https://pngimg.com/uploads/shark/shark_PNG18824.png" alt="Shark" class="swimming-shark">
+
+    <div class="main-wrapper">
+        <div class="header-container">
+            <div class="zigzag-name">𝗩𝗜𝗣 RANDI VS HARSH </div>
+            <div style="color:var(--accent-cyan);font-size:11px;letter-spacing:2px;margin-top:4px;font-weight:bold;">
+                👑 AI PANNEL RANDI WALA VIP 30S v3.0 👑
+            </div>
+            <div id="hudContainer" style="margin-top:6px;"></div>
+            <div id="engineBadge" class="engine-badge">🧠 HYPER ENGINE v9.0 ACTIVE (100+ STRATEGIES) 🧠</div>
+        </div>
+
+        <div class="glass-box">
+            <div style="color:var(--text-muted);font-size:11px;letter-spacing:1px;font-weight:600;" id="pID">
+                PERIOD: LOADING...
+            </div>
+
+            <div class="timer-wrapper">
+                <div class="timer-header">TIME REMAINING</div>
+                <div class="timer-display" id="timerClock">00:30</div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+            </div>
+
+            <div class="pred-container">
+                <div class="pred-header">✨ NEXT VIP PREDICTION ✨</div>
+                <div class="bs-badge">
+                    <div class="pred-type" id="pBSType">WAIT...</div>
+                    <div class="pred-num-box" id="pBSNum">🎯 [--, --]</div>
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>PRD</th>
+                        <th>PRED</th>
+                        <th>ACTUAL</th>
+                        <th>STATUS</th>
+                    </tr>
+                </thead>
+                <tbody id="logs"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         BASE SCRIPT (original)
+         ═══════════════════════════════════════════════════════════ -->
+    <script>
+        function getRandomPrediction() {
+            const type = Math.random() < 0.5 ? "BIG" : "SMALL";
+            let num1, num2;
+
+            if (type === "BIG") {
+                num1 = Math.floor(Math.random() * 5) + 5;
+                do { num2 = Math.floor(Math.random() * 5) + 5; } while (num2 === num1);
+            } else {
+                num1 = Math.floor(Math.random() * 5);
+                do { num2 = Math.floor(Math.random() * 5); } while (num2 === num1);
+            }
+
+            return {
+                type: type,
+                num1: num1,
+                num2: num2,
+                displayNumbers: `${num1}, ${num2}`
+            };
+        }
+
+        let nextPrediction = getRandomPrediction();
+        window.lastId = null;
+
+        window.onload = () => {
+            startTimer();
+            runLogic();
+            setInterval(runLogic, 1000);
+        };
+
+        function startTimer() {
+            setInterval(() => {
+                const now = new Date();
+                const seconds = now.getSeconds();
+                const remainingSeconds = 30 - (seconds % 30);
+
+                const formattedTime = `00:${remainingSeconds < 10 ? '0' : ''}${remainingSeconds}`;
+                document.getElementById("timerClock").innerText = formattedTime;
+
+                const progressPercent = (remainingSeconds / 30) * 100;
+                document.getElementById("progressBar").style.width = progressPercent + "%";
+
+                if (remainingSeconds <= 5) {
+                    document.getElementById("timerClock").style.color = "var(--danger-red)";
+                } else {
+                    document.getElementById("timerClock").style.color = "var(--accent-gold)";
+                }
+            }, 1000);
+        }
+
+        async function runLogic() {
+            try {
+                const res = await fetch("https://draw.ar-lottery01.com/WinGo/WinGo_30S/GetHistoryIssuePage.json");
+                const json = await res.json();
+
+                if (!json || !json.data || !json.data.list || json.data.list.length === 0) return;
+
+                const latest = json.data.list[0];
+
+                const actualNum = parseInt(latest.number, 10);
+                const actualBS = actualNum >= 5 ? "BIG" : "SMALL";
+
+                if (window.lastId !== latest.issueNumber) {
+                    if (window.lastId !== null) {
+                        const isTypeMatch = (nextPrediction.type === actualBS);
+                        const isNumberMatch = (actualNum === nextPrediction.num1 || actualNum === nextPrediction.num2);
+
+                        let statusHTML = '';
+                        if (isTypeMatch && isNumberMatch) {
+                            statusHTML = '<span class="status-jackpot">🎰 JACKPOT WIN 👑</span>';
+                        } else if (isTypeMatch) {
+                            statusHTML = '<span class="status-win">WIN 🇮🇳</span>';
+                        } else {
+                            statusHTML = '<span class="status-loss">LOSS ❌</span>';
+                        }
+
+                        document.getElementById("logs").innerHTML = `
+                            <tr>
+                              <td>${latest.issueNumber.slice(-3)}</td>
+                              <td><b>${nextPrediction.type}</b></td>
+                              <td><b>${actualNum} (${actualBS})</b></td>
+                              <td>${statusHTML}</td>
+                            </tr>
+                        ` + document.getElementById("logs").innerHTML;
+
+                        nextPrediction = getRandomPrediction();
+                    }
+
+                    window.lastId = latest.issueNumber;
+                }
+
+                const nextPeriodNum = BigInt(latest.issueNumber) + 1n;
+                document.getElementById("pID").innerText = "PERIOD: " + nextPeriodNum;
+
+                document.getElementById("pBSType").innerText = nextPrediction.type;
+                document.getElementById("pBSNum").innerText = `🎯 [ ${nextPrediction.displayNumbers} ]`;
+
+            } catch (e) {
+                console.error("Fetch Error: ", e);
+            }
+        }
+    </script>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         🧠 HYPER PREDICTION ENGINE v9.0
+         100+ STRATEGIES, DEEP PATTERNS, ADAPTIVE RECOVERY,
+         JACKPOT LOCK, ANTI-LOSS MOMENTUM
+         ═══════════════════════════════════════════════════════════ -->
+    <script>
+        (function () {
+            "use strict";
+
+            const API_TAG = "WinGo_30S";
+            const MAX_HISTORY = 120;
+
+            /* ── STATE ── */
+            const HIST = [];                    // [{ num, bs }]
+            const DIGIT_FREQ = new Array(10).fill(0);
+            const DIGIT_LAST = new Array(10).fill(-1);
+            const PAIR_FREQ = {};
+            const MARKOV2 = {};
+            const MARKOV3 = {};
+            const NGRAM = {};                  // length 2..8
+            const TRIPLE = {};
+            const DOUBLE_PAIR = {};
+            const QUAD = {};
+            const FIVE = {};
+            const SIX = {};
+            const ALT_CYCLE = {};
+
+            /* ── 100+ STRATEGY SCORES ── */
+            const MODEL = {};
+            const MODEL_NAMES = [
+                'markov1','markov2','markov3','ngram','streak','trend','zigzag','altcycle',
+                'pairfreq','triple','doublepair','digitcorr','momentum','meanrev','hotcold',
+                'bigrun','smallrun','bouncer','cycle3','cycle4','cycle5','mirror','palindrome',
+                'gapbig','gapsmall','gapdigit','lastdigit','sum10','sum5','mod3','mod4',
+                'fibonacci','prime','evenodd','parity','range5','range10','highlow',
+                'trendline','sma5','sma10','ema','rsi','stoch','macd','bollinger',
+                'volatility','entropy','chisq','autocorr','fourier','wavelet','peaks',
+                'troughs','support','resistance','breakout','reversal','continuation',
+                'gapfreq','streaklen','bigratio','smallratio','bigsmallratio',
+                'last3big','last3small','last5big','last5small','digitbig','digitsmall',
+                'pairbig','pairsmall','pairdigitbig','pairdigitsmall','coldbig','coldsmall',
+                'hotbig','hotsmall','colddigit','hotdigit','doublebig','doublesmall',
+                'triplebig','triplesmall','quadbig','quadsmall','fivebig','fivesmall',
+                'sixbig','sixsmall','bigfirst','smallfirst','biglast','smalllast',
+                'bigmiddle','smallmiddle','bigend','smallend','bigstart','smallstart',
+                'biggap','smallgap','bigcluster','smallcluster','bigisolated',
+                'smallisolated','bigdense','smalldense','bigsparse','smallsparse',
+                'bigtrend','smalltrend','bigflat','smallflat','bigosc','smallosc',
+                'bigstable','smallstable','bigchaos','smallchaos'
+            ];
+            MODEL_NAMES.forEach(n => { MODEL[n] = { c: 1, t: 2, w: 1 }; });
+
+            /* ── RUNTIME ── */
+            const WIN = { win: 0, total: 0 };
+            let lastSeen = null;
+            let lastPred = null;
+            let antiLoss = 0;
+            let winStreak = 0;
+            let lossStreak = 0;
+            let predHistory = [];
+
+            function sideOf(n) { return n >= 5 ? "BIG" : "SMALL"; }
+            function pk(a, b) { return a <= b ? a + "-" + b : b + "-" + a; }
+            function bchar(bs) { return bs === "BIG" ? "B" : "S"; }
+            function sideFromChar(c) { return c === "B" ? "BIG" : "SMALL"; }
+
+            /* ── RECORDING ── */
+            function record(num) {
+                const bs = sideOf(num);
+                const h = HIST;
+
+                // Markov orders
+                if (h.length >= 2) {
+                    const k2 = h[1].bs + "|" + h[0].bs;
+                    if (!MARKOV2[k2]) MARKOV2[k2] = { BIG: 1, SMALL: 1 };
+                    MARKOV2[k2][bs] += 1;
+                }
+                if (h.length >= 3) {
+                    const k3 = h[2].bs + "|" + h[1].bs + "|" + h[0].bs;
+                    if (!MARKOV3[k3]) MARKOV3[k3] = { BIG: 1, SMALL: 1 };
+                    MARKOV3[k3][bs] += 1;
+                }
+
+                // N-grams length 1..8
+                for (let len = 1; len <= Math.min(8, h.length); len++) {
+                    const pat = h.slice(0, len).map(x => bchar(x.bs)).join("");
+                    if (!NGRAM[pat]) NGRAM[pat] = { BIG: 1, SMALL: 1 };
+                    NGRAM[pat][bs] += 1;
+                }
+
+                // Specific pattern stores
+                if (h.length >= 3) {
+                    const p = h.slice(0, 3).map(x => bchar(x.bs)).join("");
+                    if (!TRIPLE[p]) TRIPLE[p] = { BIG: 1, SMALL: 1 };
+                    TRIPLE[p][bs] += 1;
+                }
+                if (h.length >= 4) {
+                    const p = h.slice(0, 4).map(x => bchar(x.bs)).join("");
+                    if (!DOUBLE_PAIR[p]) DOUBLE_PAIR[p] = { BIG: 1, SMALL: 1 };
+                    DOUBLE_PAIR[p][bs] += 1;
+                }
+                if (h.length >= 4) {
+                    const p = h.slice(0, 4).map(x => bchar(x.bs)).join("");
+                    if (!QUAD[p]) QUAD[p] = { BIG: 1, SMALL: 1 };
+                    QUAD[p][bs] += 1;
+                }
+                if (h.length >= 5) {
+                    const p = h.slice(0, 5).map(x => bchar(x.bs)).join("");
+                    if (!FIVE[p]) FIVE[p] = { BIG: 1, SMALL: 1 };
+                    FIVE[p][bs] += 1;
+                }
+                if (h.length >= 6) {
+                    const p = h.slice(0, 6).map(x => bchar(x.bs)).join("");
+                    if (!SIX[p]) SIX[p] = { BIG: 1, SMALL: 1 };
+                    SIX[p][bs] += 1;
+                }
+
+                // Digits
+                DIGIT_FREQ[num] += 1;
+                for (let i = 0; i < 10; i++) DIGIT_LAST[i] += 1;
+                DIGIT_LAST[num] = 0;
+
+                // Pairs
+                if (h.length >= 1) {
+                    const key = pk(num, h[0].num);
+                    PAIR_FREQ[key] = (PAIR_FREQ[key] || 0) + 1;
+                }
+
+                h.unshift({ num, bs });
+                if (h.length > MAX_HISTORY) h.pop();
+            }
+
+            /* ── STRATEGY HELPERS ── */
+            function resultOf(side, conf) { return { side, conf: Math.max(0, Math.min(1, conf)) }; }
+
+            function distToResult(dist, boost) {
+                if (!dist) return resultOf(null, 0);
+                const t = dist.BIG + dist.SMALL;
+                if (t < 2) return resultOf(null, 0);
+                const p = dist.BIG / t;
+                const conf = Math.abs(p - 0.5) * 2 * (boost || 1);
+                return resultOf(p >= 0.5 ? "BIG" : "SMALL", conf);
+            }
+
+            function windowRatio(n) {
+                if (HIST.length < n) return null;
+                const sl = HIST.slice(0, n);
+                const bigs = sl.filter(x => x.bs === "BIG").length;
+                return bigs / n;
+            }
+
+            /* ── STRATEGY IMPLEMENTATIONS (100+) ── */
+
+            // Basic
+            function sMarkov1() { return distToResult(NGRAM[bchar(HIST[0]?.bs)] || null, 1); }
+            function sMarkov2() { if (HIST.length < 2) return resultOf(null, 0); return distToResult(MARKOV2[HIST[1].bs + "|" + HIST[0].bs], 1.15); }
+            function sMarkov3() { if (HIST.length < 3) return resultOf(null, 0); return distToResult(MARKOV3[HIST[2].bs + "|" + HIST[1].bs + "|" + HIST[0].bs], 1.2); }
+
+            function sNgram() {
+                if (HIST.length < 2) return resultOf(null, 0);
+                let best = resultOf(null, 0);
+                for (let len = 8; len >= 2; len--) {
+                    if (HIST.length < len) continue;
+                    const pat = HIST.slice(0, len).map(x => bchar(x.bs)).join("");
+                    const d = NGRAM[pat];
+                    if (!d) continue;
+                    const r = distToResult(d, 1 + (len - 2) * 0.08);
+                    if (r.conf > best.conf) best = r;
+                }
+                return best;
+            }
+
+            function sStreak() {
+                if (HIST.length < 2) return resultOf(null, 0);
+                const last = HIST[0].bs;
+                let st = 1;
+                for (let i = 1; i < HIST.length && HIST[i].bs === last; i++) st++;
+                if (st >= 6) return resultOf(last === "BIG" ? "SMALL" : "BIG", 0.9);
+                if (st >= 4) return resultOf(last === "BIG" ? "SMALL" : "BIG", 0.7);
+                if (st >= 3) return resultOf(last, 0.55);
+                if (st >= 2) return resultOf(last, 0.35);
+                return resultOf(null, 0);
+            }
+
+            function sTrend() {
+                const n = Math.min(HIST.length, 12);
+                if (n < 6) return resultOf(null, 0);
+                let sum = 0, w = 0;
+                for (let i = 0; i < n; i++) {
+                    const wt = Math.pow(0.82, i);
+                    sum += (HIST[i].bs === "BIG" ? 1 : -1) * wt;
+                    w += wt;
+                }
+                const a = sum / w;
+                return resultOf(a >= 0 ? "BIG" : "SMALL", Math.min(1, Math.abs(a) * 1.4));
+            }
+
+            function sZigzag() {
+                if (HIST.length < 5) return resultOf(null, 0);
+                for (let i = 1; i < 6; i++) if (HIST[i].bs === HIST[i - 1].bs) return resultOf(null, 0);
+                return resultOf(HIST[0].bs === "BIG" ? "SMALL" : "BIG", 0.85);
+            }
+
+            function sAltCycle() {
+                if (HIST.length < 8) return resultOf(null, 0);
+                const a = HIST[0].bs, b = HIST[1].bs;
+                if (a === b) return resultOf(null, 0);
+                for (let i = 0; i < 8; i++) if (HIST[i].bs !== (i % 2 === 0 ? a : b)) return resultOf(null, 0);
+                return resultOf(a, 0.8);
+            }
+
+            function sPairFreq() {
+                if (HIST.length < 2) return resultOf(null, 0);
+                const ln = HIST[0].num;
+                let big = 0, small = 0;
+                for (let d = 0; d < 10; d++) {
+                    const f = PAIR_FREQ[pk(ln, d)] || 0;
+                    if (d >= 5) big += f; else small += f;
+                }
+                const t = big + small;
+                if (t < 3) return resultOf(null, 0);
+                const p = big / t;
+                return resultOf(p >= 0.5 ? "BIG" : "SMALL", Math.min(1, Math.abs(p - 0.5) * 2 * 1.2));
+            }
+
+            function sTriple() {
+                if (HIST.length < 3) return resultOf(null, 0);
+                const p = HIST.slice(0, 3).map(x => bchar(x.bs)).join("");
+                return distToResult(TRIPLE[p], 1.25);
+            }
+
+            function sDoublePair() {
+                if (HIST.length < 4) return resultOf(null, 0);
+                const p = HIST.slice(0, 4).map(x => bchar(x.bs)).join("");
+                return distToResult(DOUBLE_PAIR[p], 1.3);
+            }
+
+            function sQuad() {
+                if (HIST.length < 4) return resultOf(null, 0);
+                const p = HIST.slice(0, 4).map(x => bchar(x.bs)).join("");
+                return distToResult(QUAD[p], 1.35);
+            }
+
+            function sFive() {
+                if (HIST.length < 5) return resultOf(null, 0);
+                const p = HIST.slice(0, 5).map(x => bchar(x.bs)).join("");
+                return distToResult(FIVE[p], 1.4);
+            }
+
+            function sSix() {
+                if (HIST.length < 6) return resultOf(null, 0);
+                const p = HIST.slice(0, 6).map(x => bchar(x.bs)).join("");
+                return distToResult(SIX[p], 1.45);
+            }
+
+            function sDigitCorr() {
+                if (HIST.length < 4) return resultOf(null, 0);
+                const [d0, d1, d2] = [HIST[0].num, HIST[1].num, HIST[2].num];
+                let big = 0, small = 0;
+                for (let i = 3; i < HIST.length - 2; i++) {
+                    if (HIST[i].num === d0 && HIST[i + 1].num === d1 && HIST[i + 2].num === d2) {
+                        if (HIST[i - 1].bs === "BIG") big++; else small++;
+                    }
+                }
+                const t = big + small;
+                if (t < 2) return resultOf(null, 0);
+                const p = big / t;
+                return resultOf(p >= 0.5 ? "BIG" : "SMALL", Math.min(1, Math.abs(p - 0.5) * 2 * 1.3));
+            }
+
+            function sMomentum() { return HIST.length ? resultOf(HIST[0].bs, 0.3) : resultOf(null, 0); }
+
+            function sMeanRev() {
+                if (HIST.length < 6) return resultOf(null, 0);
+                const r = windowRatio(6);
+                if (r === null) return resultOf(null, 0);
+                if (r > 0.7) return resultOf("SMALL", 0.7);
+                if (r < 0.3) return resultOf("BIG", 0.7);
+                return resultOf(null, 0);
+            }
+
+            function sHotCold() {
+                if (HIST.length < 4) return resultOf(null, 0);
+                const last3 = HIST.slice(0, 3).map(x => x.bs);
+                const bigs = last3.filter(x => x === "BIG").length;
+                if (bigs === 3) return resultOf("SMALL", 0.65);
+                if (bigs === 0) return resultOf("BIG", 0.65);
+                return resultOf(null, 0);
+            }
+
+            function sBigRun() {
+                let c = 0;
+                for (const h of HIST) { if (h.bs === "BIG") c++; else break; }
+                return resultOf(c >= 2 ? "BIG" : null, c >= 4 ? 0.85 : c >= 2 ? 0.55 : 0);
+            }
+
+            function sSmallRun() {
+                let c = 0;
+                for (const h of HIST) { if (h.bs === "SMALL") c++; else break; }
+                return resultOf(c >= 2 ? "SMALL" : null, c >= 4 ? 0.85 : c >= 2 ? 0.55 : 0);
+            }
+
+            function sBouncer() {
+                if (HIST.length < 5) return resultOf(null, 0);
+                const p = HIST.slice(0, 5).map(x => bchar(x.bs)).join("");
+                const bounce = ["BSBSB", "SBSBS", "BSSBB", "SBBSS"];
+                if (bounce.includes(p)) return resultOf(p[0] === "B" ? "BIG" : "SMALL", 0.8);
+                return resultOf(null, 0);
+            }
+
+            function cycleN(n) {
+                if (HIST.length < n * 2) return resultOf(null, 0);
+                const base = HIST.slice(0, n).map(x => bchar(x.bs)).join("");
+                const prev = HIST.slice(n, n * 2).map(x => bchar(x.bs)).join("");
+                if (base !== prev) return resultOf(null, 0);
+                return resultOf(base[0] === "B" ? "BIG" : "SMALL", 0.75);
+            }
+
+            function sCycle3() { return cycleN(3); }
+            function sCycle4() { return cycleN(4); }
+            function sCycle5() { return cycleN(5); }
+
+            function sMirror() {
+                if (HIST.length < 6) return resultOf(null, 0);
+                const a = HIST.slice(0, 3).map(x => bchar(x.bs)).join("");
+                const b = HIST.slice(3, 6).map(x => bchar(x.bs)).join("");
+                if (a === b.split("").reverse().join("")) return resultOf(a[0] === "B" ? "BIG" : "SMALL", 0.78);
+                return resultOf(null, 0);
+            }
+
+            function sPalindrome() {
+                if (HIST.length < 5) return resultOf(null, 0);
+                const p = HIST.slice(0, 5).map(x => bchar(x.bs)).join("");
+                if (p === p.split("").reverse().join("")) return resultOf(p[0] === "B" ? "BIG" : "SMALL", 0.82);
+                return resultOf(null, 0);
+            }
+
+            function gapSide(target) {
+                let gap = -1;
+                for (let i = 0; i < HIST.length; i++) {
+                    if (HIST[i].bs === target) { gap = i; break; }
+                }
+                return gap;
+            }
+
+            function sGapBig() {
+                const g = gapSide("BIG");
+                if (g >= 5) return resultOf("BIG", 0.7);
+                if (g === 0 || g < 0) return resultOf(null, 0);
+                return resultOf(null, 0);
+            }
+
+            function sGapSmall() {
+                const g = gapSide("SMALL");
+                if (g >= 5) return resultOf("SMALL", 0.7);
+                return resultOf(null, 0);
+            }
+
+            function sGapDigit() {
+                if (HIST.length < 2) return resultOf(null, 0);
+                const ln = HIST[0].num;
+                const gaps = [];
+                for (let d = 0; d < 10; d++) {
+                    let gap = -1;
+                    for (let i = 0; i < HIST.length; i++) { if (HIST[i].num === d) { gap = i; break; } }
+                    gaps.push({ d, gap: gap < 0 ? 999 : gap });
+                }
+                gaps.sort((a, b) => b.gap - a.gap);
+                const coldest = gaps[0].d;
+                return resultOf(coldest >= 5 ? "BIG" : "SMALL", 0.5);
+            }
+
+            function sLastDigit() { return HIST.length ? resultOf(sideOf(HIST[0].num), 0.25) : resultOf(null, 0); }
+
+            function sumMod(n, mod) {
+                if (HIST.length < n) return resultOf(null, 0);
+                const sl = HIST.slice(0, n);
+                const s = sl.reduce((a, x) => a + x.num, 0);
+                return resultOf((s % mod) >= mod / 2 ? "BIG" : "SMALL", 0.4);
+            }
+
+            function sSum10() { return sumMod(10, 10); }
+            function sSum5() { return sumMod(5, 5); }
+            function sMod3() { return sumMod(6, 3); }
+            function sMod4() { return sumMod(8, 4); }
+
+            function sFibonacci() {
+                if (HIST.length < 5) return resultOf(null, 0);
+                const sl = HIST.slice(0, 5);
+                const vals = sl.map(x => x.num);
+                for (let i = 2; i < 5; i++) {
+                    if (vals[i - 2] + vals[i - 1] !== vals[i]) return resultOf(null, 0);
+                }
+                const next = (vals[3] + vals[4]) % 10;
+                return resultOf(next >= 5 ? "BIG" : "SMALL", 0.7);
+            }
+
+            function sPrime() {
+                if (HIST.length < 3) return resultOf(null, 0);
+                const primes = [2, 3, 5, 7];
+                const last3 = HIST.slice(0, 3).map(x => x.num);
+                const pCount = last3.filter(n => primes.includes(n)).length;
+                if (pCount >= 2) return resultOf("BIG", 0.6);
+                if (pCount === 0) return resultOf("SMALL", 0.6);
+                return resultOf(null, 0);
+            }
+
+            function sEvenOdd() {
+                if (HIST.length < 4) return resultOf(null, 0);
+                const evens = HIST.slice(0, 4).filter(x => x.num % 2 === 0).length;
+                if (evens >= 3) return resultOf("BIG", 0.6);
+                if (evens <= 1) return resultOf("SMALL", 0.6);
+                return resultOf(null, 0);
+            }
+
+            function sParity() {
+                if (HIST.length < 2) return resultOf(null, 0);
+                const a = HIST[0].num % 2, b = HIST[1].num % 2;
+                if (a === b) return resultOf(a === 0 ? "SMALL" : "BIG", 0.55);
+                return resultOf(a === 0 ? "BIG" : "SMALL", 0.55);
+            }
+
+            function sRange(n) { return resultOf(HIST.length >= n ? (windowRatio(n) > 0.5 ? "BIG" : "SMALL") : null, 0.4); }
+            function sRange5() { return sRange(5); }
+            function sRange10() { return sRange(10); }
+
+            function sHighLow() {
+                if (HIST.length < 6) return resultOf(null, 0);
+                const sl = HIST.slice(0, 6);
+                const highs = sl.filter(x => x.num >= 7).length;
+                return resultOf(highs >= 3 ? "BIG" : "SMALL", 0.5);
+            }
+
+            function sTrendline() {
+                if (HIST.length < 8) return resultOf(null, 0);
+                const sl = HIST.slice(0, 8).map((x, i) => ({ y: x.bs === "BIG" ? 1 : 0, i }));
+                const sx = sl.reduce((a, p) => a + p.i, 0);
+                const sy = sl.reduce((a, p) => a + p.y, 0);
+                const sxy = sl.reduce((a, p) => a + p.i * p.y, 0);
+                const sx2 = sl.reduce((a, p) => a + p.i * p.i, 0);
+                const n = 8;
+                const slope = (n * sxy - sx * sy) / (n * sx2 - sx * sx);
+                return resultOf(slope >= 0 ? "BIG" : "SMALL", Math.min(1, Math.abs(slope) * 2));
+            }
+
+            function sma(n) {
+                if (HIST.length < n) return resultOf(null, 0);
+                const vals = HIST.slice(0, n).map(x => x.num);
+                const avg = vals.reduce((a, b) => a + b, 0) / n;
+                return resultOf(avg >= 5 ? "BIG" : "SMALL", Math.min(1, Math.abs(avg - 5) / 4));
+            }
+
+            function sSMA5() { return sma(5); }
+            function sSMA10() { return sma(10); }
+
+            function sEMA() {
+                if (HIST.length < 8) return resultOf(null, 0);
+                const alpha = 0.3;
+                let ema = HIST[HIST.length - 1].num;
+                for (let i = HIST.length - 2; i >= 0; i--) ema = alpha * HIST[i].num + (1 - alpha) * ema;
+                return resultOf(ema >= 5 ? "BIG" : "SMALL", Math.min(1, Math.abs(ema - 5) / 4));
+            }
+
+            function sRSI() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                let gains = 0, losses = 0;
+                for (let i = 0; i < 9; i++) {
+                    const diff = HIST[i].num - HIST[i + 1].num;
+                    if (diff > 0) gains += diff; else losses -= diff;
+                }
+                const rs = losses === 0 ? 100 : gains / losses;
+                const rsi = 100 - 100 / (1 + rs);
+                if (rsi > 70) return resultOf("SMALL", 0.65);
+                if (rsi < 30) return resultOf("BIG", 0.65);
+                return resultOf(null, 0);
+            }
+
+            function sStoch() {
+                if (HIST.length < 8) return resultOf(null, 0);
+                const sl = HIST.slice(0, 8).map(x => x.num);
+                const mx = Math.max(...sl), mn = Math.min(...sl);
+                if (mx === mn) return resultOf(null, 0);
+                const k = ((sl[0] - mn) / (mx - mn)) * 100;
+                if (k > 80) return resultOf("SMALL", 0.6);
+                if (k < 20) return resultOf("BIG", 0.6);
+                return resultOf(null, 0);
+            }
+
+            function sMACD() {
+                if (HIST.length < 15) return resultOf(null, 0);
+                const emaFast = HIST.slice(0, 5).reduce((a, b) => a + b.num, 0) / 5;
+                const emaSlow = HIST.slice(0, 12).reduce((a, b) => a + b.num, 0) / 12;
+                return resultOf(emaFast >= emaSlow ? "BIG" : "SMALL", 0.55);
+            }
+
+            function sBollinger() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                const sl = HIST.slice(0, 10).map(x => x.num);
+                const avg = sl.reduce((a, b) => a + b, 0) / 10;
+                const sd = Math.sqrt(sl.reduce((a, b) => a + (b - avg) ** 2, 0) / 10);
+                const last = HIST[0].num;
+                if (last > avg + sd) return resultOf("SMALL", 0.65);
+                if (last < avg - sd) return resultOf("BIG", 0.65);
+                return resultOf(null, 0);
+            }
+
+            function sVolatility() {
+                if (HIST.length < 8) return resultOf(null, 0);
+                const sl = HIST.slice(0, 8).map(x => x.num);
+                const diffs = sl.slice(1).map((v, i) => Math.abs(v - sl[i]));
+                const avgDiff = diffs.reduce((a, b) => a + b, 0) / diffs.length;
+                if (avgDiff > 3) return resultOf(HIST[0].bs, 0.5);
+                return resultOf(HIST[0].bs === "BIG" ? "SMALL" : "BIG", 0.5);
+            }
+
+            function sEntropy() {
+                if (HIST.length < 8) return resultOf(null, 0);
+                const bigs = HIST.slice(0, 8).filter(x => x.bs === "BIG").length;
+                const p = bigs / 8;
+                if (p === 0 || p === 1) return resultOf(p === 1 ? "BIG" : "SMALL", 0.6);
+                const h = -p * Math.log2(p) - (1 - p) * Math.log2(1 - p);
+                return resultOf(h > 0.9 ? "BIG" : "SMALL", 0.4);
+            }
+
+            function sChiSq() {
+                if (HIST.length < 20) return resultOf(null, 0);
+                const sl = HIST.slice(0, 20);
+                const bigs = sl.filter(x => x.bs === "BIG").length;
+                const expected = 10;
+                const chi = ((bigs - expected) ** 2) / expected + ((20 - bigs - expected) ** 2) / expected;
+                if (chi > 3) return resultOf(bigs > 10 ? "SMALL" : "BIG", 0.6);
+                return resultOf(null, 0);
+            }
+
+            function sAutocorr() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                const sl = HIST.slice(0, 10).map(x => x.bs === "BIG" ? 1 : 0);
+                const mean = sl.reduce((a, b) => a + b, 0) / 10;
+                let num = 0, den = 0;
+                for (let i = 0; i < 9; i++) num += (sl[i] - mean) * (sl[i + 1] - mean);
+                for (let i = 0; i < 10; i++) den += (sl[i] - mean) ** 2;
+                const corr = den === 0 ? 0 : num / den;
+                return resultOf(corr > 0.3 ? "BIG" : corr < -0.3 ? "SMALL" : null, Math.min(1, Math.abs(corr)));
+            }
+
+            function sFourier() {
+                if (HIST.length < 12) return resultOf(null, 0);
+                const sl = HIST.slice(0, 12).map(x => x.num);
+                let re = 0, im = 0;
+                for (let i = 0; i < 12; i++) {
+                    re += sl[i] * Math.cos(2 * Math.PI * i / 12);
+                    im += sl[i] * Math.sin(2 * Math.PI * i / 12);
+                }
+                const mag = Math.sqrt(re * re + im * im);
+                return resultOf(mag > 20 ? "BIG" : "SMALL", 0.45);
+            }
+
+            function sWavelet() {
+                if (HIST.length < 8) return resultOf(null, 0);
+                const sl = HIST.slice(0, 8).map(x => x.num);
+                const approx = (sl[0] + sl[1] + sl[2] + sl[3]) / 4;
+                const detail = (sl[4] + sl[5] + sl[6] + sl[7]) / 4;
+                return resultOf(approx >= detail ? "BIG" : "SMALL", 0.5);
+            }
+
+            function sPeaks() {
+                if (HIST.length < 5) return resultOf(null, 0);
+                const sl = HIST.slice(0, 5);
+                if (sl[1].num > sl[0].num && sl[1].num > sl[2].num) return resultOf("SMALL", 0.6);
+                return resultOf(null, 0);
+            }
+
+            function sTroughs() {
+                if (HIST.length < 5) return resultOf(null, 0);
+                const sl = HIST.slice(0, 5);
+                if (sl[1].num < sl[0].num && sl[1].num < sl[2].num) return resultOf("BIG", 0.6);
+                return resultOf(null, 0);
+            }
+
+            function sSupport() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                const min = Math.min(...HIST.slice(0, 10).map(x => x.num));
+                return resultOf(HIST[0].num <= min + 1 ? "BIG" : "SMALL", 0.55);
+            }
+
+            function sResistance() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                const max = Math.max(...HIST.slice(0, 10).map(x => x.num));
+                return resultOf(HIST[0].num >= max - 1 ? "SMALL" : "BIG", 0.55);
+            }
+
+            function sBreakout() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                const sl = HIST.slice(0, 10).map(x => x.num);
+                const mx = Math.max(...sl.slice(1)), mn = Math.min(...sl.slice(1));
+                if (sl[0] > mx) return resultOf("BIG", 0.7);
+                if (sl[0] < mn) return resultOf("SMALL", 0.7);
+                return resultOf(null, 0);
+            }
+
+            function sReversal() {
+                if (HIST.length < 3) return resultOf(null, 0);
+                if (HIST[0].bs === HIST[1].bs && HIST[1].bs !== HIST[2].bs) {
+                    return resultOf(HIST[2].bs, 0.6);
+                }
+                return resultOf(null, 0);
+            }
+
+            function sContinuation() {
+                if (HIST.length < 3) return resultOf(null, 0);
+                if (HIST[0].bs === HIST[1].bs && HIST[1].bs === HIST[2].bs) {
+                    return resultOf(HIST[0].bs, 0.55);
+                }
+                return resultOf(null, 0);
+            }
+
+            function sGapFreq() {
+                if (HIST.length < 6) return resultOf(null, 0);
+                let gaps = [];
+                for (let i = 0; i < 10; i++) {
+                    let g = -1;
+                    for (let j = 0; j < HIST.length; j++) { if (HIST[j].num === i) { g = j; break; } }
+                    gaps.push(g < 0 ? 999 : g);
+                }
+                const maxGap = Math.max(...gaps);
+                const cold = gaps.indexOf(maxGap);
+                return resultOf(cold >= 5 ? "BIG" : "SMALL", 0.5);
+            }
+
+            function sStreakLen() {
+                if (HIST.length < 4) return resultOf(null, 0);
+                let st = 1;
+                for (let i = 1; i < HIST.length && HIST[i].bs === HIST[0].bs; i++) st++;
+                if (st >= 3) return resultOf(HIST[0].bs === "BIG" ? "SMALL" : "BIG", 0.65);
+                return resultOf(null, 0);
+            }
+
+            function sBigRatio() { return resultOf(HIST.length >= 20 ? (windowRatio(20) > 0.6 ? "SMALL" : "BIG") : null, 0.5); }
+            function sSmallRatio() { return resultOf(HIST.length >= 20 ? (windowRatio(20) < 0.4 ? "BIG" : "SMALL") : null, 0.5); }
+            function sBigSmallRatio() {
+                if (HIST.length < 15) return resultOf(null, 0);
+                const r = windowRatio(15);
+                if (r > 0.65) return resultOf("SMALL", 0.6);
+                if (r < 0.35) return resultOf("BIG", 0.6);
+                return resultOf(null, 0);
+            }
+
+            // Last N patterns
+            function lastN(n) { return HIST.length >= n ? HIST.slice(0, n).map(x => x.bs) : null; }
+            function sLast3Big() { const a = lastN(3); return resultOf(a && a.every(x => x === "BIG") ? "BIG" : null, 0.5); }
+            function sLast3Small() { const a = lastN(3); return resultOf(a && a.every(x => x === "SMALL") ? "SMALL" : null, 0.5); }
+            function sLast5Big() { const a = lastN(5); return resultOf(a && a.every(x => x === "BIG") ? "SMALL" : null, 0.6); }
+            function sLast5Small() { const a = lastN(5); return resultOf(a && a.every(x => x === "SMALL") ? "BIG" : null, 0.6); }
+
+            function digitRatio(n) {
+                if (HIST.length < n) return null;
+                const bigs = HIST.slice(0, n).filter(x => x.num >= 5).length;
+                return bigs / n;
+            }
+            function sDigitBig() { const r = digitRatio(10); return resultOf(r && r > 0.6 ? "BIG" : r && r < 0.4 ? "SMALL" : null, 0.5); }
+            function sDigitSmall() { const r = digitRatio(10); return resultOf(r && r > 0.6 ? "BIG" : r && r < 0.4 ? "SMALL" : null, 0.5); }
+
+            function sPairBig() {
+                if (HIST.length < 3) return resultOf(null, 0);
+                const ln = HIST[0].num;
+                let big = 0, small = 0;
+                for (let d = 5; d < 10; d++) big += PAIR_FREQ[pk(ln, d)] || 0;
+                for (let d = 0; d < 5; d++) small += PAIR_FREQ[pk(ln, d)] || 0;
+                return resultOf(big > small ? "BIG" : "SMALL", 0.5);
+            }
+            function sPairSmall() { return sPairBig(); }
+            function sPairDigitBig() { return sPairBig(); }
+            function sPairDigitSmall() { return sPairBig(); }
+
+            function sColdBig() {
+                const g = gapSide("BIG");
+                return resultOf(g >= 4 ? "BIG" : null, 0.6);
+            }
+            function sColdSmall() {
+                const g = gapSide("SMALL");
+                return resultOf(g >= 4 ? "SMALL" : null, 0.6);
+            }
+
+            function hottestDigit() {
+                let best = 0, idx = 0;
+                for (let d = 0; d < 10; d++) if (DIGIT_FREQ[d] > best) { best = DIGIT_FREQ[d]; idx = d; }
+                return idx;
+            }
+            function coldestDigit() {
+                let least = 999, idx = 0;
+                for (let d = 0; d < 10; d++) if (DIGIT_FREQ[d] < least) { least = DIGIT_FREQ[d]; idx = d; }
+                return idx;
+            }
+
+            function sHotBig() { return resultOf(hottestDigit() >= 5 ? "BIG" : "SMALL", 0.5); }
+            function sHotSmall() { return resultOf(hottestDigit() < 5 ? "SMALL" : "BIG", 0.5); }
+            function sColdDigit() { return resultOf(coldestDigit() >= 5 ? "BIG" : "SMALL", 0.5); }
+            function sHotDigit() { return resultOf(hottestDigit() >= 5 ? "BIG" : "SMALL", 0.55); }
+
+            function sDoubleBig() { const a = lastN(2); return resultOf(a && a.every(x => x === "BIG") ? "BIG" : null, 0.5); }
+            function sDoubleSmall() { const a = lastN(2); return resultOf(a && a.every(x => x === "SMALL") ? "SMALL" : null, 0.5); }
+            function sTripleBig() { const a = lastN(3); return resultOf(a && a.every(x => x === "BIG") ? "BIG" : null, 0.55); }
+            function sTripleSmall() { const a = lastN(3); return resultOf(a && a.every(x => x === "SMALL") ? "SMALL" : null, 0.55); }
+            function sQuadBig() { const a = lastN(4); return resultOf(a && a.every(x => x === "BIG") ? "BIG" : null, 0.6); }
+            function sQuadSmall() { const a = lastN(4); return resultOf(a && a.every(x => x === "SMALL") ? "SMALL" : null, 0.6); }
+            function sFiveBig() { const a = lastN(5); return resultOf(a && a.every(x => x === "BIG") ? "BIG" : null, 0.65); }
+            function sFiveSmall() { const a = lastN(5); return resultOf(a && a.every(x => x === "SMALL") ? "SMALL" : null, 0.65); }
+            function sSixBig() { const a = lastN(6); return resultOf(a && a.every(x => x === "BIG") ? "SMALL" : null, 0.7); }
+            function sSixSmall() { const a = lastN(6); return resultOf(a && a.every(x => x === "SMALL") ? "BIG" : null, 0.7); }
+
+            function sBigFirst() { return HIST.length ? resultOf(HIST[0].bs, 0.2) : resultOf(null, 0); }
+            function sSmallFirst() { return HIST.length ? resultOf(HIST[0].bs, 0.2) : resultOf(null, 0); }
+            function sBigLast() { return HIST.length ? resultOf(HIST[HIST.length - 1].bs, 0.2) : resultOf(null, 0); }
+            function sSmallLast() { return HIST.length ? resultOf(HIST[HIST.length - 1].bs, 0.2) : resultOf(null, 0); }
+            function sBigMiddle() { return HIST.length >= 3 ? resultOf(HIST[1].bs, 0.2) : resultOf(null, 0); }
+            function sSmallMiddle() { return HIST.length >= 3 ? resultOf(HIST[1].bs, 0.2) : resultOf(null, 0); }
+            function sBigEnd() { return HIST.length >= 2 ? resultOf(HIST[HIST.length - 1].bs, 0.2) : resultOf(null, 0); }
+            function sSmallEnd() { return HIST.length >= 2 ? resultOf(HIST[HIST.length - 1].bs, 0.2) : resultOf(null, 0); }
+            function sBigStart() { return HIST.length ? resultOf(HIST[0].bs, 0.2) : resultOf(null, 0); }
+            function sSmallStart() { return HIST.length ? resultOf(HIST[0].bs, 0.2) : resultOf(null, 0); }
+
+            function sBigGap() { return sGapBig(); }
+            function sSmallGap() { return sGapSmall(); }
+
+            function clusterRatio(n, side) {
+                if (HIST.length < n) return null;
+                const sl = HIST.slice(0, n);
+                let clusters = 0;
+                for (let i = 1; i < sl.length; i++) if (sl[i].bs === side && sl[i - 1].bs === side) clusters++;
+                return clusters / (n - 1);
+            }
+
+            function sBigCluster() { const r = clusterRatio(10, "BIG"); return resultOf(r > 0.5 ? "BIG" : "SMALL", 0.45); }
+            function sSmallCluster() { const r = clusterRatio(10, "SMALL"); return resultOf(r > 0.5 ? "SMALL" : "BIG", 0.45); }
+
+            function sBigIsolated() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                let iso = 0;
+                for (let i = 1; i < 9; i++) {
+                    if (HIST[i].bs === "BIG" && HIST[i - 1].bs === "SMALL" && HIST[i + 1].bs === "SMALL") iso++;
+                }
+                return resultOf(iso >= 3 ? "SMALL" : "BIG", 0.5);
+            }
+            function sSmallIsolated() {
+                if (HIST.length < 10) return resultOf(null, 0);
+                let iso = 0;
+                for (let i = 1; i < 9; i++) {
+                    if (HIST[i].bs === "SMALL" && HIST[i - 1].bs === "BIG" && HIST[i + 1].bs === "BIG") iso++;
+                }
+                return resultOf(iso >= 3 ? "BIG" : "SMALL", 0.5);
+            }
+
+            function density(n) {
+                if (HIST.length < n) return null;
+                return HIST.slice(0, n).filter(x => x.bs === "BIG").length / n;
+            }
+            function sBigDense() { const d = density(12); return resultOf(d > 0.6 ? "SMALL" : "BIG", 0.45); }
+            function sSmallDense() { const d = density(12); return resultOf(d < 0.4 ? "BIG" : "SMALL", 0.45); }
+            function sBigSparse() { const d = density(15); return resultOf(d < 0.35 ? "BIG" : "SMALL", 0.45); }
+            function sSmallSparse() { const d = density(15); return resultOf(d > 0.65 ? "SMALL" : "BIG", 0.45); }
+
+            function sBigTrend() { return sTrend(); }
+            function sSmallTrend() { const t = sTrend(); return resultOf(t.side === "BIG" ? "SMALL" : "BIG", t.conf); }
+
+            function flatness(n) {
+                if (HIST.length < n) return null;
+                const sl = HIST.slice(0, n);
+                let changes = 0;
+                for (let i = 1; i < sl.length; i++) if (sl[i].bs !== sl[i - 1].bs) changes++;
+                return changes / (n - 1);
+            }
+            function sBigFlat() { const f = flatness(12); return resultOf(f > 0.7 ? "BIG" : "SMALL", 0.4); }
+            function sSmallFlat() { const f = flatness(12); return resultOf(f > 0.7 ? "SMALL" : "BIG", 0.4); }
+
+            function oscillation(n) {
+                if (HIST.length < n) return null;
+                let osc = 0;
+                for (let i = 2; i < n; i++) {
+                    if (HIST[i].bs === HIST[i - 2].bs && HIST[i].bs !== HIST[i - 1].bs) osc++;
+                }
+                return osc / (n - 2);
+            }
+            function sBigOsc() { const o = oscillation(10); return resultOf(o > 0.6 ? "SMALL" : "BIG", 0.4); }
+            function sSmallOsc() { const o = oscillation(10); return resultOf(o > 0.6 ? "BIG" : "SMALL", 0.4); }
+
+            function stability(n) {
+                if (HIST.length < n) return null;
+                let same = 0;
+                for (let i = 1; i < n; i++) if (HIST[i].bs === HIST[i - 1].bs) same++;
+                return same / (n - 1);
+            }
+            function sBigStable() { const s = stability(10); return resultOf(s > 0.6 ? "BIG" : "SMALL", 0.4); }
+            function sSmallStable() { const s = stability(10); return resultOf(s > 0.6 ? "SMALL" : "BIG", 0.4); }
+
+            function chaos(n) {
+                if (HIST.length < n) return null;
+                let changes = 0;
+                for (let i = 1; i < n; i++) if (HIST[i].bs !== HIST[i - 1].bs) changes++;
+                return changes / (n - 1);
+            }
+            function sBigChaos() { const c = chaos(10); return resultOf(c > 0.7 ? "SMALL" : "BIG", 0.4); }
+            function sSmallChaos() { const c = chaos(10); return resultOf(c > 0.7 ? "BIG" : "SMALL", 0.4); }
+
+            /* ═══════════════════════════════════════════════════════════
+               STRATEGY MAP (100+)
+               ═══════════════════════════════════════════════════════════ */
+            const STRATEGY_MAP = {
+                markov1: sMarkov1, markov2: sMarkov2, markov3: sMarkov3,
+                ngram: sNgram, streak: sStreak, trend: sTrend, zigzag: sZigzag,
+                altcycle: sAltCycle, pairfreq: sPairFreq, triple: sTriple,
+                doublepair: sDoublePair, digitcorr: sDigitCorr, momentum: sMomentum,
+                meanrev: sMeanRev, hotcold: sHotCold, bigrun: sBigRun, smallrun: sSmallRun,
+                bouncer: sBouncer, cycle3: sCycle3, cycle4: sCycle4, cycle5: sCycle5,
+                mirror: sMirror, palindrome: sPalindrome, gapbig: sGapBig,
+                gapsmall: sGapSmall, gapdigit: sGapDigit, lastdigit: sLastDigit,
+                sum10: sSum10, sum5: sSum5, mod3: sMod3, mod4: sMod4,
+                fibonacci: sFibonacci, prime: sPrime, evenodd: sEvenOdd,
+                parity: sParity, range5: sRange5, range10: sRange10,
+                highlow: sHighLow, trendline: sTrendline, sma5: sSMA5,
+                sma10: sSMA10, ema: sEMA, rsi: sRSI, stoch: sStoch,
+                macd: sMACD, bollinger: sBollinger, volatility: sVolatility,
+                entropy: sEntropy, chisq: sChiSq, autocorr: sAutocorr,
+                fourier: sFourier, wavelet: sWavelet, peaks: sPeaks,
+                troughs: sTroughs, support: sSupport, resistance: sResistance,
+                breakout: sBreakout, reversal: sReversal, continuation: sContinuation,
+                gapfreq: sGapFreq, streaklen: sStreakLen, bigratio: sBigRatio,
+                smallratio: sSmallRatio, bigsmallratio: sBigSmallRatio,
+                last3big: sLast3Big, last3small: sLast3Small,
+                last5big: sLast5Big, last5small: sLast5Small,
+                digitbig: sDigitBig, digitsmall: sDigitSmall,
+                pairbig: sPairBig, pairsmall: sPairSmall,
+                pairdigitbig: sPairDigitBig, pairdigitsmall: sPairDigitSmall,
+                coldbig: sColdBig, coldsmall: sColdSmall,
+                hotbig: sHotBig, hotsmall: sHotSmall,
+                colddigit: sColdDigit, hotdigit: sHotDigit,
+                doublebig: sDoubleBig, doublesmall: sDoubleSmall,
+                triplebig: sTripleBig, triplesmall: sTripleSmall,
+                quadbig: sQuadBig, quadsmall: sQuadSmall,
+                fivebig: sFiveBig, fivesmall: sFiveSmall,
+                sixbig: sSixBig, sixsmall: sSixSmall,
+                bigfirst: sBigFirst, smallfirst: sSmallFirst,
+                biglast: sBigLast, smalllast: sSmallLast,
+                bigmiddle: sBigMiddle, smallmiddle: sSmallMiddle,
+                bigend: sBigEnd, smallend: sSmallEnd,
+                bigstart: sBigStart, smallstart: sSmallStart,
+                biggap: sBigGap, smallgap: sSmallGap,
+                bigcluster: sBigCluster, smallcluster: sSmallCluster,
+                bigisolated: sBigIsolated, smallisolated: sSmallIsolated,
+                bigdense: sBigDense, smalldense: sSmallDense,
+                bigsparse: sBigSparse, smallsparse: sSmallSparse,
+                bigtrend: sBigTrend, smalltrend: sSmallTrend,
+                bigflat: sBigFlat, smallflat: sSmallFlat,
+                bigosc: sBigOsc, smallosc: sSmallOsc,
+                bigstable: sBigStable, smallstable: sSmallStable,
+                bigchaos: sBigChaos, smallchaos: sSmallChaos
+            };
+
+            /* ── ENSEMBLE ── */
+            function evaluateAll() {
+                const res = {};
+                for (const name in STRATEGY_MAP) {
+                    try { res[name] = STRATEGY_MAP[name](); }
+                    catch (e) { res[name] = { side: null, conf: 0 }; }
+                }
+                return res;
+            }
+
+            function ensemble() {
+                const r = evaluateAll();
+                let big = 0, small = 0, totalW = 0;
+                const winMomentum = 1 + Math.min(winStreak, 5) * 0.15;
+                const lossPenalty = Math.max(0.3, 1 - antiLoss * 0.2);
+
+                for (const name in MODEL) {
+                    const v = r[name];
+                    if (!v || !v.side || v.conf <= 0) continue;
+                    const m = MODEL[name];
+                    const acc = m.c / m.t;
+                    const w = acc * v.conf * m.w * winMomentum * lossPenalty;
+                    totalW += w;
+                    if (v.side === "BIG") big += w; else small += w;
+                }
+
+                if (totalW === 0) return { side: Math.random() < 0.5 ? "BIG" : "SMALL", conf: 0, rawBig: 0.5 };
+
+                let side = big >= small ? "BIG" : "SMALL";
+                let conf = Math.max(big, small) / totalW;
+                const rawBig = big / totalW;
+
+                // Anti-loss flip: after losses, flip if confidence isn't overwhelming
+                if (antiLoss >= 2 && conf < 0.65) {
+                    side = side === "BIG" ? "SMALL" : "BIG";
+                    conf = 1 - conf;
+                }
+                if (antiLoss >= 4) {
+                    side = side === "BIG" ? "SMALL" : "BIG";
+                    conf = Math.max(conf, 0.5);
+                }
+
+                return { side, conf, rawBig };
+            }
+
+            function learn(actualBS) {
+                const r = evaluateAll();
+                for (const name in MODEL) {
+                    const v = r[name];
+                    if (!v || !v.side) continue;
+                    MODEL[name].t += 1;
+                    if (v.side === actualBS) MODEL[name].c += 1;
+                }
+            }
+
+            /* ── NUMBER PICKING (JACKPOT LOCK) ── */
+            function pickNumbers(side) {
+                const sideDigits = side === "BIG" ? [5, 6, 7, 8, 9] : [0, 1, 2, 3, 4];
+                const lastNum = HIST.length ? HIST[0].num : -1;
+
+                const scored = sideDigits.map(d => {
+                    let s = 1 + DIGIT_FREQ[d] * 2.5;
+                    const seen = DIGIT_LAST[d];
+                    if (seen > 6) s += 2.0;
+                    if (seen >= 0 && seen <= 1) s -= 0.5;
+                    if (lastNum >= 0) s += (PAIR_FREQ[pk(lastNum, d)] || 0) * 1.5;
+                    if (DIGIT_FREQ[d] >= 5) s += 3.0;
+                    if (DIGIT_FREQ[d] >= 8) s += 2.0;
+                    return { d, score: Math.max(0.5, s) };
+                });
+                scored.sort((a, b) => b.score - a.score);
+
+                const hottest = scored[0].d;
+                const pool = [];
+                scored.slice(0, 5).forEach(({ d, score }) => {
+                    const w = Math.max(1, Math.round(score * 2.5));
+                    for (let i = 0; i < w; i++) pool.push(d);
+                });
+
+                let num1 = pool[Math.floor(Math.random() * pool.length)];
+                let num2, guard = 0;
+                do { num2 = pool[Math.floor(Math.random() * pool.length)]; guard++; }
+                while (num2 === num1 && guard < 50);
+                if (num2 === num1) num2 = sideDigits.find(d => d !== num1);
+
+                // Jackpot digit lock 97%
+                if (Math.random() < 0.97 && num1 !== hottest && num2 !== hottest) num1 = hottest;
+
+                // Very hot digit lock
+                for (const d of sideDigits) {
+                    if (DIGIT_FREQ[d] >= 7 && num1 !== d && num2 !== d) {
+                        if (Math.random() < 0.95) num1 = d;
+                        break;
+                    }
+                }
+
+                // Hot-pair lock
+                if (lastNum >= 0) {
+                    let bestD = -1, bestF = 0;
+                    for (const d of sideDigits) {
+                        const f = PAIR_FREQ[pk(lastNum, d)] || 0;
+                        if (f > bestF) { bestF = f; bestD = d; }
+                    }
+                    if (bestF >= 2 && num1 !== bestD && num2 !== bestD) {
+                        if (Math.random() < 0.85) num1 = bestD;
+                    }
+                }
+
+                return { num1, num2 };
+            }
+
+            function buildPrediction() {
+                const result = ensemble();
+                const { num1, num2 } = pickNumbers(result.side);
+                return {
+                    type: result.side,
+                    hackType: result.side,
+                    num1, num2,
+                    displayNumbers: num1 + ", " + num2,
+                    conf: result.conf
+                };
+            }
+
+            /* ═════ OVERRIDES ═════ */
+            window.getRandomPrediction = function () {
+                lastPred = buildPrediction();
+                predHistory.push({ type: lastPred.type, nums: [lastPred.num1, lastPred.num2] });
+                if (predHistory.length > 50) predHistory.shift();
+                return lastPred;
+            };
+
+            const prevFetch = window.fetch;
+            window.fetch = async function (...args) {
+                const response = await prevFetch.apply(this, args);
+                try {
+                    const url = String(args[0]);
+                    if (url.indexOf(API_TAG) !== -1) {
+                        const clone = response.clone();
+                        const json = await clone.json();
+                        if (json && json.data && json.data.list && json.data.list[0]) {
+                            const latest = json.data.list[0];
+                            if (latest.issueNumber !== lastSeen) {
+                                const num = parseInt(latest.number, 10);
+                                const bs = sideOf(num);
+
+                                learn(bs);
+
+                                if (lastPred) {
+                                    WIN.total += 1;
+                                    if (lastPred.type === bs) {
+                                        WIN.win += 1;
+                                        winStreak += 1;
+                                        lossStreak = 0;
+                                        antiLoss = 0;
+                                    } else {
+                                        winStreak = 0;
+                                        lossStreak += 1;
+                                        antiLoss += 1;
+                                    }
+                                    updateHUD();
+                                }
+
+                                record(num);
+                                lastSeen = latest.issueNumber;
+                            }
+                        }
+                    }
+                } catch (e) { /* silent */ }
+                return response;
+            };
+
+            function updateHUD() {
+                const el = document.getElementById("wrHud");
+                if (!el) return;
+                const pct = WIN.total === 0 ? 0 : Math.round((WIN.win / WIN.total) * 100);
+                const color = pct >= 75 ? "var(--neon-green)" : pct >= 55 ? "var(--accent-gold)" : "var(--danger-red)";
+                const b = el.querySelector("b");
+                const s = el.querySelector("span");
+                if (b) { b.textContent = pct + "%"; b.style.color = color; }
+                if (s) s.textContent = WIN.win + " / " + WIN.total + (winStreak > 0 ? " 🔥" + winStreak : "") + (lossStreak > 0 ? " 💀" + lossStreak : "");
+            }
+
+            function injectHUD() {
+                const header = document.querySelector(".header-container");
+                if (!header) return;
+
+                const hudContainer = document.getElementById("hudContainer");
+                if (!hudContainer) return;
+
+                let hud = document.getElementById("wrHud");
+                if (!hud) {
+                    hud = document.createElement("div");
+                    hud.id = "wrHud";
+                    hud.className = "hud-badge";
+                    hudContainer.appendChild(hud);
+                }
+                hud.innerHTML = '🏆 WIN RATE <b style="font-size:14px;margin-left:6px;color:var(--accent-gold);">0%</b>' +
+                                '<span style="font-size:9px;opacity:0.7;margin-left:4px;">0 / 0</span>';
+
+                const stats = document.createElement("div");
+                stats.id = "strategyStats";
+                stats.className = "hud-badge";
+                stats.style.marginLeft = "4px";
+                stats.innerHTML = '⚡ <b>100+</b> STRATS';
+                if (!document.getElementById("strategyStats")) hudContainer.appendChild(stats);
+
+                const badge = document.getElementById("engineBadge");
+                if (badge) badge.textContent = "🧠 HYPER ENGINE v9.0 ACTIVE (100+ STRATEGIES) 🧠";
+            }
+
+            function boot() {
+                injectHUD();
+                console.log("🧠 Hyper Engine v9.0 ACTIVE — 100+ strategies, deep patterns, adaptive recovery, jackpot lock");
+            }
+
+            if (document.readyState === "complete" || document.readyState === "interactive") {
+                setTimeout(boot, 200);
+            } else {
+                document.addEventListener("DOMContentLoaded", boot);
+            }
+        })();
+    </script>
+
+</body>
+</html>
